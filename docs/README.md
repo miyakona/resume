@@ -28,6 +28,10 @@ permalink: /
 - **スクラムマスター・アジャイルコーチ（2023/01〜2025/12）**：大規模スクラム（LeSS）でチームと組織づくりを支援
 - **エンジニア（2026/01〜現在）**：社内業務の自動化と AI 活用（コーポレートサイト約 80 ページの静的サイト移行、社内向け MCP サーバーの開発など）、エンジニアが在籍しない組織のシステム開発・IT 基盤の整備を担当。コーディングエージェントを活用
 
+### 興味・価値観
+
+利用者から直接困りごとを聞き、技術的な調査や小さな改修で素早く解決する仕事にやりがいを感じます。利用者の反応を確かめながら、短いサイクルで改善を重ねることを大切にしています。
+
 ### 発信・ポートフォリオ
 [![Github](https://img.shields.io/badge/GitHub-miyakona-%2312100E.svg?style=flat-square&logo=Github&logoColor=white)](https://github.com/miyakona)
 [![Zenn](https://img.shields.io/badge/Zenn-miyakona-3EA8FF?style=flat-square&logo=zenn&logoColor=white)](https://zenn.dev/miyakona)
